@@ -8,11 +8,6 @@
 
 它不吵不闹，也不替你做决定：默认写简体，你说要看繁体，它才轻轻翻一页。
 
-> [!IMPORTANT]
-> 仓库地址里的用户名已经替你填成 `Euphrosina`，不用再改啦。星星徽章要等仓库真正推到 GitHub 之后才会亮，本地预览时它是灰的，属于正常，不是它闹脾气。
->
-> 其余五枚徽章不依赖仓库地址，推上去就能显示。
-
 ## 这里住着谁
 
 按 GitHub 官方文档的说法，一篇 README 该先讲清楚「项目做什么、为什么有用、怎么开始、去哪求助、谁在维护」。那就照着这个顺序，慢慢说。
@@ -213,7 +208,7 @@ GitHub 会从二级以上标题自动生成大纲，点开文件右上角的 Out
 - [shields.io](https://shields.io/) —— 顶部徽章的静态与动态写法
 
 <details>
-<summary>给维护者的一小段：怎么把这一包推上去</summary>
+<summary>给维护者的一小段：想再推一份时</summary>
 
 以下操作在你自己的电脑上做，用 `gh auth login` 或 Git Credential Manager 完成登录。不要把任何访问令牌写进命令、远程地址或配置文件，也不要把它贴进对话里。
 
@@ -234,6 +229,6 @@ gh repo create AnthropicSans-CJK-Extension --public --source=. --push
 # git push -u origin main
 ```
 
-推完回到仓库首页，把 `Euphrosina` 是否替换干净、星星徽章是否亮着、样张是否显示，顺手看一眼就好。
+推完回到仓库首页，看一眼样张与徽章有没有好好待着，顺手就好。
 
 </details>
