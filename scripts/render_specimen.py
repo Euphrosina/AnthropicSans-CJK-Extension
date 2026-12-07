@@ -92,7 +92,7 @@ def label_sz(body):
 
 
 class Specimen:
-    def __init__(self, path, name, sub, theme, version='1.1.0-dev', license='SIL OFL 1.1'):
+    def __init__(self, path, name, sub, theme, version='1.1.0', license='SIL OFL 1.1'):
         self.path = str(path)
         self.name = name
         self.sub = sub
@@ -408,7 +408,7 @@ def main():
     ap.add_argument('--name', required=True)
     ap.add_argument('--sub', required=True)
     ap.add_argument('--out', required=True)
-    ap.add_argument('--version', default='1.1.0-dev')
+    ap.add_argument('--version', default='1.1.0')
     ap.add_argument('--license', default='SIL OFL 1.1')
     ap.add_argument('--theme', choices=['light', 'dark', 'both'], default='both')
     a = ap.parse_args()

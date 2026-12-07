@@ -64,7 +64,7 @@ JP / KR 两个分支各附一对同版式样张。
 python scripts/render_specimen.py AnthropicSans-Regular-CJK-Pan.ttf \
   --name "Anthropic Sans CJK Pan" \
   --sub "Regular 400 · Pan-CJK 合并版" \
-  --version 1.1.0-dev --license "SIL OFL 1.1" \
+  --version 1.1.0 --license "SIL OFL 1.1" \
   --out specimen
 ```
 
