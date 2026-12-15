@@ -1,0 +1,47 @@
+{
+  "base": "AnthropicSans-Regular-CJK.ttf",
+  "branches": [
+    {
+      "variant": "Fangsong",
+      "family": "Anthropic Sans CJK Fangsong",
+      "postscript": "AnthropicSansCJK-Fangsong",
+      "output": "AnthropicSans-Regular-CJK-Fangsong.ttf",
+      "size": 23318960,
+      "sources": [
+        "zhuque"
+      ],
+      "glyphs_total": 42573,
+      "cjk_glyph_candidates": 40890,
+      "replaced": 18902,
+      "source_usage": {
+        "zhuque": 18902
+      },
+      "fallback_to_oppo": 21988,
+      "empty_outlines": 1,
+      "vertical_out_of_hhea": 0,
+      "simplified_traditional_aligned_pairs": 13097,
+      "vertical_sample": []
+    },
+    {
+      "variant": "Kai",
+      "family": "Anthropic Sans CJK Kai",
+      "postscript": "AnthropicSansCJK-Kai",
+      "output": "AnthropicSans-Regular-CJK-Kai.ttf",
+      "size": 24352504,
+      "sources": [
+        "nuokai"
+      ],
+      "glyphs_total": 42573,
+      "cjk_glyph_candidates": 40890,
+      "replaced": 40826,
+      "source_usage": {
+        "nuokai": 40826
+      },
+      "fallback_to_oppo": 64,
+      "empty_outlines": 1,
+      "vertical_out_of_hhea": 0,
+      "simplified_traditional_aligned_pairs": 13097,
+      "vertical_sample": []
+    }
+  ]
+}

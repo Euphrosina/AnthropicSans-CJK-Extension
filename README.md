@@ -2,13 +2,15 @@
 
 > 一句话说完：给 Anthropic Sans 悄悄补上中文和繁体中文，后来日文假名与韩文音节也拎着小包袱住进来了；西文的骨架原样留住，字一排一排乖乖坐好。
 
-[![version 1.1.0](https://img.shields.io/badge/version-1.1.0-2f6f4f?style=flat-square)](./README.md#技术规格) [![63,860 glyphs](https://img.shields.io/badge/glyphs-63%2C860-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![UPM 2000](https://img.shields.io/badge/UPM-2000-6a5acd?style=flat-square)](./README.md#技术规格) [![13,097 TC pairs](https://img.shields.io/badge/TC%20pairs-13%2C097-d98b2b?style=flat-square)](./README.md#遇到繁体它轻轻翻一页) [![GitHub stars](https://img.shields.io/github/stars/Euphrosina/AnthropicSans-CJK-Extension?style=flat-square)](https://github.com/Euphrosina/AnthropicSans-CJK-Extension/stargazers) [![license OFL 1.1 + upstream](https://img.shields.io/badge/license-OFL%201.1%20%2B%20upstream-orange?style=flat-square)](./README.md#许可与授权)
+[![version 1.2.0](https://img.shields.io/badge/version-1.2.0-2f6f4f?style=flat-square)](./README.md#技术规格) [![63,860 glyphs](https://img.shields.io/badge/glyphs-63%2C860-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![UPM 2000](https://img.shields.io/badge/UPM-2000-6a5acd?style=flat-square)](./README.md#技术规格) [![13,097 TC pairs](https://img.shields.io/badge/TC%20pairs-13%2C097-d98b2b?style=flat-square)](./README.md#遇到繁体它轻轻翻一页) [![style branches](https://img.shields.io/badge/styles-Fangsong%20%2B%20Kai-8f7a66?style=flat-square)](./STYLE-BRANCHES.md) [![GitHub stars](https://img.shields.io/github/stars/Euphrosina/AnthropicSans-CJK-Extension?style=flat-square)](https://github.com/Euphrosina/AnthropicSans-CJK-Extension/stargazers) [![license OFL 1.1 + upstream](https://img.shields.io/badge/license-OFL%201.1%20%2B%20upstream-orange?style=flat-square)](./README.md#许可与授权)
 
 它原本只认识拉丁字母，遇见汉字就只好装作没看见。这个仓库做的事很朴素：把 OPPO Sans 4.0 的简体中文字形、OPPO Sans 4.0 TC 的繁体字形，按比例搬到 Anthropic Sans 的坐标里，让同一段文字里 `Anthropic` 和「中文」站在一起时不高不矮、不胖不瘦。
 
 后来又添了一趟远门。假名、Hangul 音节、日韩两地写惯的汉字笔形，从 Noto Sans CJK 的 JP 与 KR 变体里逐个重绘过来，仍旧按 2000 格的小屋摆好。西文一个点没动，原先那两套汉字也原样留着。
 
 它不吵不闹，也不替你做决定：默认写简体，你说要看繁体、日文、韩文，它才轻轻翻一页。
+
+再后来，又请来两位会写字的客人：一枚仿宋，一枚楷体。西文仍是那副老骨架，只把汉字的笔意换了一遍，一个瘦削清雅，一个带手写温度。详情在 [`STYLE-BRANCHES.md`](./STYLE-BRANCHES.md)。
 
 ## 这里住着谁
 
@@ -35,6 +37,14 @@
 这两张是 1.1.0 新铺的纸。按样张规范做成 2 倍图，成品 1800 像素宽、逻辑高 2530，四周留 9% 的边；五区块顺序固定、共用一条左边界，靠留白分组，一根分隔线都没画。字符集总览只列字体真有的字，三款候选字全命中，缺字跳过 0 个。细节特写放到 220 逻辑像素高，是按真实墨迹像素标出字腔、收笔角度与笔画端点，不是拿系统字体凑的替代稿。
 
 JP 与 KR 两个分支各有同版式的一对，放在 [`specimens/`](./specimens/) 里。规矩与逐项自检写在 [`SPECIMEN-README.md`](./SPECIMEN-README.md)，渲染器在 [`scripts/render_specimen.py`](./scripts/render_specimen.py)。
+
+风格分支另铺了三张纸：一张把黑体、仿宋、楷体三行摆在一起比笔形，另两张各给一枚分支单独亮相。
+
+![三种中文脾气对照：同一段「天地玄黃 宇宙洪荒 日月盈昃」分别用原本黑体、仿宋、楷体排出，下方并有「永文骨」三字放大对照](./AnthropicSans-CJK-styles-compare.png)
+
+![仿宋分支样张：细笔仿宋排出的五行中文与中西文混排，下方放大「永 文 骨 直」四字](./AnthropicSans-CJK-Fangsong-preview.png)
+
+![楷体分支样张：糯楷手写楷体排出的五行中文与中西文混排，下方放大「永 文 骨 直」四字](./AnthropicSans-CJK-Kai-preview.png)
 
 ## 把它抱回家
 
@@ -183,7 +193,7 @@ JP 与 KR 两个分支省掉了这些弯弯绕：把 `cmap` 默认直接指向�
 
 原先那两款并不含假名与韩文，上表里标着「Pan 版起」的几行是 1.1.0 才搬进来的。这事值得说清：名字里的 CJK 指的是统一汉字区，不是「中日韩文字全包」的许诺。
 
-## 五枚字体的分工
+## 七枚字体的分工
 
 | 文件 | 默认字形 | 适合谁 |
 | :--- | :--- | :--- |
@@ -192,8 +202,10 @@ JP 与 KR 两个分支省掉了这些弯弯绕：把 `cmap` 默认直接指向�
 | `AnthropicSans-Regular-CJK-Pan.ttf` | 简体 | 一份走天下，简繁日韩按语言自动翻页 |
 | `AnthropicSans-Regular-CJK-JP.ttf` | 日文汉字 + 假名 | 不认特性的软件，或只想一直用日文 |
 | `AnthropicSans-Regular-CJK-KR.ttf` | 韩文汉字 + Hangul | 不认特性的软件，或只想一直用韩文 |
+| `AnthropicSans-Regular-CJK-Fangsong.ttf` | 简体，仿宋笔意 | 想要清雅瘦削的中文，日常排版与标题 |
+| `AnthropicSans-Regular-CJK-Kai.ttf` | 简体，楷体笔意 | 想要带手写温度的中文，或者只是喜欢糯楷 |
 
-三枚新字体的字符覆盖、字形总数、度量完全一致，差别只在 `cmap` 默认指向哪一套汉字、以及要不要保留 `locl` 与 `ssXX` 开关。五枚在系统里各叫各的名字，一起装也不打架。
+前五枚的字符覆盖、字形总数、度量完全一致，差别只在 `cmap` 默认指向哪一套汉字、以及要不要保留 `locl` 与 `ssXX` 开关。后两枚是风格分支：同一个码位集合、同一套度量，换的只有汉字轮廓，西文一根没动。七枚在系统里各叫各的名字，一起装也不打架。
 
 ## 有几件小事想先说清楚
 
@@ -203,7 +215,9 @@ JP 与 KR 两个分支省掉了这些弯弯绕：把 `cmap` 默认直接指向�
 - **汉字不是全套换血。** 日韩分支只把与简中笔形有差异的码位换成 Noto 的地域字形，其余汉字仍沿用 OPPO 简体骨架。TrueType 的字形数上限是 65,535，Pan 版落在 63,860，留了 1,675 个余量，这是上限下的取舍，不是漏做。
 - **日韩多数汉字长得一样。** Noto 内部有 8,282 个差异字形是 JP 与 KR 共用的同一个 cid，约 500 个字才真正分家。这是上游字体的设计，不是两枚字体复制粘贴。
 - **提示指令清掉了。** 中文轮廓缩放后，原本为 1000 格写的 hinting 不再适用，已替换为空指令，改由渲染引擎自行处理，免得笔画被拉歪。
-- **名字是新的。** 字体内部叫 `Anthropic Sans CJK`、`Anthropic Sans CJK TC`、`Pan`、`JP`、`KR`，没有碰 Noto 与 Source 这两个保留名，也不会和系统里已有的 OPPO Sans 或 Anthropic Sans 抢名字。
+- **名字是新的。** 字体内部叫 `Anthropic Sans CJK`、`Anthropic Sans CJK TC`、`Pan`、`JP`、`KR`、`Anthropic Sans CJK Fangsong`、`Anthropic Sans CJK Kai`，没有碰 Noto、Source 与各路 OFL 保留名，也不会和系统里已有的 OPPO Sans 或 Anthropic Sans 抢名字。
+- **风格分支的简繁开关不再翻页。** `ss01` 与 `locl` 的 lookup 仍在，13,097 对映射照旧执行，但两路风格源只有 SC 一套地区笔形，简繁两侧共轮廓；要看台标笔形请用前五枚。
+- **仿宋的覆盖有缺口。** 朱雀仿宋是技术预览版，只换了 11,195 个基底码位（常用字、假名、CJK 标点都齐），扩展 A 与生僻字大多沿用 OPPO 黑体骨架；楷体源覆盖 27,776 个，几乎满格。中途试过拿剔骨仿宋补缺，两路仿宋笔意打架，撤了，宁可留一处说明白的缺口。
 
 字形来源、构建方法与授权逐项写在 [`FONT-NOTICES.md`](./FONT-NOTICES.md)，可复现的构建脚本在 [`scripts/build_pancjk.py`](./scripts/build_pancjk.py)。
 
@@ -216,12 +230,19 @@ JP 与 KR 两个分支省掉了这些弯弯绕：把 `cmap` 默认直接指向�
 - [`AnthropicSans-Regular-CJK-Pan.ttf`](./AnthropicSans-Regular-CJK-Pan.ttf) —— 合并版，简繁日韩一份走天下
 - [`AnthropicSans-Regular-CJK-JP.ttf`](./AnthropicSans-Regular-CJK-JP.ttf) —— 日文分支
 - [`AnthropicSans-Regular-CJK-KR.ttf`](./AnthropicSans-Regular-CJK-KR.ttf) —— 韩文分支
+- [`AnthropicSans-Regular-CJK-Fangsong.ttf`](./AnthropicSans-Regular-CJK-Fangsong.ttf) —— 仿宋风格分支
+- [`AnthropicSans-Regular-CJK-Kai.ttf`](./AnthropicSans-Regular-CJK-Kai.ttf) —— 楷体风格分支
+- [`STYLE-BRANCHES.md`](./STYLE-BRANCHES.md) —— 两枚风格分支的来路、覆盖与授权边界
+- [`AnthropicSans-CJK-styles-compare.png`](./AnthropicSans-CJK-styles-compare.png) —— 三种中文脾气对照
+- [`AnthropicSans-CJK-Fangsong-preview.png`](./AnthropicSans-CJK-Fangsong-preview.png) / [`AnthropicSans-CJK-Kai-preview.png`](./AnthropicSans-CJK-Kai-preview.png) —— 两枚风格分支样张
+- [`build_style_branches_report.json`](./build_style_branches_report.json) / [`verify_style_branches_report.json`](./verify_style_branches_report.json) —— 构建台账与 50 项验收
 - [`AnthropicSans-CJK-preview.png`](./AnthropicSans-CJK-preview.png) —— 简繁对照样张
 - [`specimen-light.png`](./specimen-light.png) / [`specimen-dark.png`](./specimen-dark.png) —— 纸样风浅底与深底样张
 - [`specimens/`](./specimens/) —— JP 与 KR 分支的同版式样张，各一对
 - [`SPECIMEN-README.md`](./SPECIMEN-README.md) —— 样张的画布、区块、标注与自检记录
 - [`FONT-NOTICES.md`](./FONT-NOTICES.md) —— 字形来源、覆盖数字与授权说明
-- [`OFL-1.1-NOTO.txt`](./OFL-1.1-NOTO.txt) —— 随字体分发的 SIL OFL 1.1 全文
+- [`OFL-1.1-NOTO.txt`](./OFL-1.1-NOTO.txt) —— 日韩字形随字体分发的 SIL OFL 1.1 全文
+- [`OFL-1.1.txt`](./OFL-1.1.txt) / [`OFL-NUOKAI.txt`](./OFL-NUOKAI.txt) —— 仿宋与楷体两路风格源的许可全文
 - [`scripts/`](./scripts/) —— 字体合并、终检与样张渲染脚本
 - [`README.md`](./README.md) —— 你正在读的这一篇
 - [`.gitattributes`](./.gitattributes) —— 告诉 Git 哪些文件别当文本看
@@ -243,18 +264,21 @@ GitHub 会从二级以上标题自动生成大纲，点开文件右上角的 Out
 - [ ] 在更多编辑器里实测 `ss02` 与 `ss03` 的表现，把结论补进上表
 - [ ] 给日文与韩文各做一张更长的段落样张
 - [x] 做一张按规范排的纸样风样张，浅底深底各一版
+- [x] 单独做仿宋与楷体两枚风格分支，不动原先五枚
 
 改动前请先开个 Issue 说一句打算做什么，免得两个人同时给同一个字补笔画，那场面会有点可爱但很浪费。
 
 ## 许可与授权
 
-本仓库只分发字体构建产物与说明文档，**不重新授权上游字体**。这一版一共三路来源，请分开看：
+本仓库只分发字体构建产物与说明文档，**不重新授权上游字体**。这一版一共五路来源，请分开看：
 
 - **西文字形**来自 Anthropic Sans，**简体与繁体汉字**来自 OPPO Sans 4.0 与 OPPO Sans 4.0 TC，各自的权利归各自的权利人。能否使用、能否再分发、能否商用，请以那两套字体的原始许可条款为准，使用前自行核对。
 - **假名、Hangul 与日韩地域汉字**来自 Noto Sans CJK / Source Han Sans，采用 [SIL Open Font License 1.1](./OFL-1.1-NOTO.txt)。许可全文与原始版权声明已随仓库附带，字体内 `name` 表也写入了 Adobe 署名。
-- 按 OFL 的要求，含这些字形的文件属于衍生字体：分发时须附上许可文本与版权声明，不得使用 `Noto` 或 `Source` 作为字体名，且衍生字体本身须以 OFL 1.1 授权，不能单独声明成 MIT 或闭源。
+- **仿宋风格骨架**来自朱雀仿宋（技术预览），Copyright 2023 JadeFoci，采用 [SIL Open Font License 1.1](./OFL-1.1.txt)。
+- **楷体风格骨架**来自糯楷 Nuokai（基于霞鹜文楷、Klee One 与 Gaegu），Copyright 2021-2026 LXGW 及各上游作者，采用 [SIL Open Font License 1.1](./OFL-NUOKAI.txt)，保留名详见该文件。
+- 按 OFL 的要求，含这些字形的文件属于衍生字体：分发时须附上许可文本与版权声明，不得使用 `Noto`、`Source` 与各路保留名作为字体名，且衍生字体本身须以 OFL 1.1 授权，不能单独声明成 MIT 或闭源。
 
-因此这一版的授权是「一路明确的 OFL 1.1，加两路以上游条款为准」，没有替任何一路擅自点头。README、样张、脚本与 `.gitattributes` 由本仓库维护，可随仓库一起引用。
+因此这一版的授权是「三路明确的 OFL 1.1，加两路以上游条款为准」，没有替任何一路擅自点头。README、样张、脚本与 `.gitattributes` 由本仓库维护，可随仓库一起引用。
 
 ## 参考
 
@@ -277,11 +301,11 @@ cd AnthropicSans-CJK-Extension
 # 仓库已存在，不必再 git init；用户名 Euphrosina 也早写进 README
 
 git add -A
-git commit -m "Add JP / KR / Pan fonts and paper specimens"
+git commit -m "Add Fangsong and Kai style branches"
 git push origin main
 ```
 
-发新的发布包时，把三枚字体、两张主样张与许可文本收进整包，重算 `SHA256SUMS.txt`，再到 Releases 里建一个新 tag、挂上资产。GitHub 自动附带的 Source code 压缩包是仓库快照，别和整包拿混。
+发新的发布包时，把七枚字体、五张主样张与许可文本收进整包，重算 `SHA256SUMS.txt`，再到 Releases 里建一个新 tag、挂上资产。GitHub 自动附带的 Source code 压缩包是仓库快照，别和整包拿混。
 
 推完回到仓库首页，看一眼样张与徽章有没有好好待着，顺手就好。
 

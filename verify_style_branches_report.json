@@ -1,0 +1,311 @@
+{
+  "passed": 50,
+  "total": 50,
+  "failed": [],
+  "checks": [
+    {
+      "branch": "Fangsong",
+      "name": "字形总数与基底一致",
+      "ok": true,
+      "detail": "42573"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "字形顺序与基底一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "cmap 逐码位一致",
+      "ok": true,
+      "detail": "29278 码位"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "hmtx 全部步进一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "UPM 2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "垂直度量未动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "OS/2 typo/win 未动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "字重 Regular 400",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "GSUB lookup 数不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "GSUB 特性集合不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "ss01 / locl 映射不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "GPOS 与 STAT 不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "cmap 子表结构不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong",
+      "name": "家族名独立且不撞保留名",
+      "ok": true,
+      "detail": "Anthropic Sans CJK Fangsong"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "署名写入 name ID 0",
+      "ok": true,
+      "detail": "CJK outlines: Zhuque Fangsong (technical preview), Copyright 2023 JadeFoci, SIL "
+    },
+    {
+      "branch": "Fangsong",
+      "name": "西文字形轮廓零变化",
+      "ok": true,
+      "detail": "抽查 400 枚"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "随机 400 字形轮廓可读",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "抽样字形无残留 hinting 指令",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "汉字本体落在 hhea 内",
+      "ok": true,
+      "detail": "(-264, 1670)"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "简繁两侧共轮廓（源只有 SC 一套笔形）",
+      "ok": true,
+      "detail": "300/300"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "HB 混排 advance 与基底逐位一致",
+      "ok": true,
+      "detail": "19 位 / 基底 19 位"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "HB 中文两格 1988",
+      "ok": true,
+      "detail": "1988"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "ss01 仍切到 t_ 字形",
+      "ok": true,
+      "detail": "t_uni9AA8"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "PIL 中文渲染出墨迹",
+      "ok": true,
+      "detail": "(27, 30, 1077, 89)"
+    },
+    {
+      "branch": "Fangsong",
+      "name": "文件大小低于 GitHub 100 MB",
+      "ok": true,
+      "detail": "22.24"
+    },
+    {
+      "branch": "Kai",
+      "name": "字形总数与基底一致",
+      "ok": true,
+      "detail": "42573"
+    },
+    {
+      "branch": "Kai",
+      "name": "字形顺序与基底一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "cmap 逐码位一致",
+      "ok": true,
+      "detail": "29278 码位"
+    },
+    {
+      "branch": "Kai",
+      "name": "hmtx 全部步进一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "UPM 2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "垂直度量未动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "OS/2 typo/win 未动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "字重 Regular 400",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "GSUB lookup 数不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "GSUB 特性集合不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "ss01 / locl 映射不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "GPOS 与 STAT 不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "cmap 子表结构不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai",
+      "name": "家族名独立且不撞保留名",
+      "ok": true,
+      "detail": "Anthropic Sans CJK Kai"
+    },
+    {
+      "branch": "Kai",
+      "name": "署名写入 name ID 0",
+      "ok": true,
+      "detail": "CJK outlines: Nuokai, derived from LXGW WenKai v1.510, Klee One and Gaegu, Copyr"
+    },
+    {
+      "branch": "Kai",
+      "name": "西文字形轮廓零变化",
+      "ok": true,
+      "detail": "抽查 400 枚"
+    },
+    {
+      "branch": "Kai",
+      "name": "随机 400 字形轮廓可读",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "branch": "Kai",
+      "name": "抽样字形无残留 hinting 指令",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "branch": "Kai",
+      "name": "汉字本体落在 hhea 内",
+      "ok": true,
+      "detail": "(-235, 1656)"
+    },
+    {
+      "branch": "Kai",
+      "name": "简繁两侧共轮廓（源只有 SC 一套笔形）",
+      "ok": true,
+      "detail": "300/300"
+    },
+    {
+      "branch": "Kai",
+      "name": "HB 混排 advance 与基底逐位一致",
+      "ok": true,
+      "detail": "19 位 / 基底 19 位"
+    },
+    {
+      "branch": "Kai",
+      "name": "HB 中文两格 1988",
+      "ok": true,
+      "detail": "1988"
+    },
+    {
+      "branch": "Kai",
+      "name": "ss01 仍切到 t_ 字形",
+      "ok": true,
+      "detail": "t_uni9AA8"
+    },
+    {
+      "branch": "Kai",
+      "name": "PIL 中文渲染出墨迹",
+      "ok": true,
+      "detail": "(27, 31, 1077, 88)"
+    },
+    {
+      "branch": "Kai",
+      "name": "文件大小低于 GitHub 100 MB",
+      "ok": true,
+      "detail": "23.22"
+    }
+  ],
+  "sha256": {
+    "Fangsong": "662b0a639bbfcafd4e935d848f3b0b38b15ea0f48e32edc8bee231362ea71145",
+    "Kai": "4d01a46e88a3c6f1e566f8d63db6612139bbca8de2d15af79c213996fb4d602b"
+  }
+}
