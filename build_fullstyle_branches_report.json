@@ -1,0 +1,40 @@
+{
+  "branches": [
+    {
+      "variant": "Fangsong Full",
+      "family": "Anthropic Sans CJK Fangsong Full",
+      "postscript": "AnthropicSansCJK-Fangsong-Full",
+      "output": "AnthropicSans-Regular-CJK-Fangsong-Full.ttf",
+      "size": 23484812,
+      "base": "AnthropicSans-Regular-CJK-Fangsong.ttf",
+      "latin_source": "/usr/share/fonts/truetype/zhuque-fangsong/ZhuqueFangsong-Regular.ttf",
+      "scale": 2.0,
+      "glyphs_total": 42573,
+      "cmap_codepoints": 29278,
+      "non_cjk_codepoints": 1438,
+      "non_cjk_replaced": 1043,
+      "non_cjk_missing_codepoints": 395,
+      "actual_changed_non_cjk_glyphs": 1079,
+      "actual_changed_cjk_glyphs": 0,
+      "sha256": "c0b4f3d9a037ead73b18aa0ccdb6ec4458ac70618c3eb348f66e0b998e0cb9e1"
+    },
+    {
+      "variant": "Kai Full",
+      "family": "Anthropic Sans CJK Kai Full",
+      "postscript": "AnthropicSansCJK-Kai-Full",
+      "output": "AnthropicSans-Regular-CJK-Kai-Full.ttf",
+      "size": 24397716,
+      "base": "AnthropicSans-Regular-CJK-Kai.ttf",
+      "latin_source": "/data/workspace/Nuokai-Regular.ttf",
+      "scale": 2.0,
+      "glyphs_total": 42573,
+      "cmap_codepoints": 29278,
+      "non_cjk_codepoints": 1438,
+      "non_cjk_replaced": 326,
+      "non_cjk_missing_codepoints": 1112,
+      "actual_changed_non_cjk_glyphs": 561,
+      "actual_changed_cjk_glyphs": 0,
+      "sha256": "a26ed2fa004b92c58711e95c1db667a43b2c004fc26b789c1e0e6a54740f2a71"
+    }
+  ]
+}

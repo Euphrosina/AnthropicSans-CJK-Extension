@@ -1,0 +1,311 @@
+{
+  "passed": 50,
+  "total": 50,
+  "failed": [],
+  "checks": [
+    {
+      "branch": "Fangsong Full",
+      "name": "字形总数与基底分支一致",
+      "ok": true,
+      "detail": "42573"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "字形顺序一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "cmap 逐码位一致",
+      "ok": true,
+      "detail": "29278 码位"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "hmtx 全部步进一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "UPM 2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "垂直度量未动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "OS/2 typo/win 未动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "字重 Regular 400",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "GSUB lookup 数不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "GSUB 特性集合不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "ss01 / locl 映射不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "GPOS 与 STAT 不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "cmap 子表结构不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "家族名独立且不撞保留名",
+      "ok": true,
+      "detail": "Anthropic Sans CJK Fangsong Full"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "署名写入 name ID 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "基本拉丁可见字形全换笔",
+      "ok": true,
+      "detail": "94/94，space 为空轮廓例外"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "A / l / O 轮廓已换",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "中文轮廓逐点零变化",
+      "ok": true,
+      "detail": "比对 27840 个码位 / 27840 枚字形"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "随机 500 字形轮廓可读",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "抽样无残留 hinting 指令",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "西文字面落在 hhea 内",
+      "ok": true,
+      "detail": "(-538, 1614)"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "HB 混排 advance 与基底逐位一致",
+      "ok": true,
+      "detail": "26 位"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "ss01 仍切到 t_ 字形",
+      "ok": true,
+      "detail": "t_uni9AA8"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "PIL 中西混排渲染出墨迹",
+      "ok": true,
+      "detail": "(27, 32, 959, 96)"
+    },
+    {
+      "branch": "Fangsong Full",
+      "name": "文件大小低于 100 MB",
+      "ok": true,
+      "detail": "22.4"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "字形总数与基底分支一致",
+      "ok": true,
+      "detail": "42573"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "字形顺序一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "cmap 逐码位一致",
+      "ok": true,
+      "detail": "29278 码位"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "hmtx 全部步进一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "UPM 2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "垂直度量未动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "OS/2 typo/win 未动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "字重 Regular 400",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "GSUB lookup 数不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "GSUB 特性集合不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "ss01 / locl 映射不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "GPOS 与 STAT 不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "cmap 子表结构不变",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "家族名独立且不撞保留名",
+      "ok": true,
+      "detail": "Anthropic Sans CJK Kai Full"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "署名写入 name ID 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "基本拉丁可见字形全换笔",
+      "ok": true,
+      "detail": "94/94，space 为空轮廓例外"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "A / l / O 轮廓已换",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "branch": "Kai Full",
+      "name": "中文轮廓逐点零变化",
+      "ok": true,
+      "detail": "比对 27840 个码位 / 27840 枚字形"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "随机 500 字形轮廓可读",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "抽样无残留 hinting 指令",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "西文字面落在 hhea 内",
+      "ok": true,
+      "detail": "(-352, 1582)"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "HB 混排 advance 与基底逐位一致",
+      "ok": true,
+      "detail": "26 位"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "ss01 仍切到 t_ 字形",
+      "ok": true,
+      "detail": "t_uni9AA8"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "PIL 中西混排渲染出墨迹",
+      "ok": true,
+      "detail": "(27, 31, 959, 91)"
+    },
+    {
+      "branch": "Kai Full",
+      "name": "文件大小低于 100 MB",
+      "ok": true,
+      "detail": "23.27"
+    }
+  ],
+  "sha256": {
+    "Fangsong Full": "c0b4f3d9a037ead73b18aa0ccdb6ec4458ac70618c3eb348f66e0b998e0cb9e1",
+    "Kai Full": "a26ed2fa004b92c58711e95c1db667a43b2c004fc26b789c1e0e6a54740f2a71"
+  }
+}
